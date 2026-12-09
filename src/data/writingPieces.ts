@@ -6,6 +6,32 @@ export function readingTime(wordCount) {
 }
 
 export const writingPieces = [
+        {
+    slug: 'Small-time-Monsters',
+    title: 'Small-time-Monsters',
+    excerpt: 'Forthcoming in khōréō. In the meantime, read the other great speculative short stories',
+    publication: 'khōréō',
+    date: '2027-06',
+    year: '2027',
+    genre: 'Short Story',
+    href: 'https://www.khoreomag.com/',
+    wordCount: 3200,
+    featured: true,
+    readingTime: readingTime(3200),
+  },
+  {
+    slug: 'Swimming-Lessons',
+    title: 'Swimming-Lessons',
+    excerpt: 'We watched her watch the pool, the skin around her eyes worn. We masked our unease.',
+    publication: 'Flash Frog',
+    date: '2026-08',
+    year: '2026',
+    genre: 'Short Story',
+    href: 'https://www.flash-frog.com/2026/08/24/swimming-lessons-by-karina-ko/',
+    wordCount: 1000,
+    featured: true,
+    readingTime: readingTime(1000),
+  },
   {
     slug: 'Protocol-for-a-First-Date',
     title: 'Protocol for a First Date',
