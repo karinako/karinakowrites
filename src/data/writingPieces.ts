@@ -9,7 +9,7 @@ export const writingPieces = [
         {
     slug: 'Small-time-Monsters',
     title: 'Small-time-Monsters',
-    excerpt: 'Forthcoming in khōréō. In the meantime, read the other great speculative short stories',
+    excerpt: 'Forthcoming in khōréō in June 2027. In the meantime, read the other great speculative short stories',
     publication: 'khōréō',
     date: '2027-06',
     year: '2027',
